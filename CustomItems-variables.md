@@ -1,5 +1,4 @@
-# All Custom Item Variables
-### If you get any info on the untested variables [make a comment here](https://github.com/xamionex/DarkwoodCustomizer/discussions/21)
+**If you get any info on the untested variables [make a comment here](https://github.com/xamionex/DarkwoodCustomizer/discussions/21)**
 
 * iconType // string // Changes the item's icon to another one, requires id
 * fireMode // string // Changes firemode of a weapon (semi, burst, fullauto/auto, single)
