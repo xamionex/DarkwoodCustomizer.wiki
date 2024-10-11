@@ -1,5 +1,6 @@
 **If you get any info on the untested variables [make a comment here](https://github.com/xamionex/DarkwoodCustomizer/discussions/21)**
 
+## Tested
 * iconType // string // Changes the item's icon to another one, requires id
 * fireMode // string // Changes firemode of a weapon (semi, burst, fullauto/auto, single)
 * hasAmmo // bool // Whether or not the item has ammo
