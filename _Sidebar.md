@@ -1,9 +1,12 @@
-**Mod Guide**
+### Mod Guide
 - [Installation](https://github.com/xamionex/DarkwoodCustomizer/wiki/Installation)
 - [Configuration using the Manager](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration-using-ConfigurationManager)
 - [Manual Configuration](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration)
 
-**Customs Guides**
+### Mod Sections
+- [!Mod Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/!Mod-Section)
+
+### Customs Guides
 - [Getting Started with Customs](https://github.com/xamionex/DarkwoodCustomizer/wiki/Getting-Started-with-Customs)
 - [Custom Items Variables](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Items-Variables)
 - [Custom Loot](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Loot)
