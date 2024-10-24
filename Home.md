@@ -1,7 +1,8 @@
 # Welcome to the DarkwoodCustomizer wiki!
 
-## Important Pages:
+### Important Pages:
 
-### [Installation](https://github.com/xamionex/DarkwoodCustomizer/wiki/Installation)
-### [Configuration using the Manager](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration-using-ConfigurationManager)
-### [Manual Configuration](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration)
+- [Installation](https://github.com/xamionex/DarkwoodCustomizer/wiki/Installation)
+- [Configuration using the Manager](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration-using-ConfigurationManager)
+- [Manual Configuration](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration)
+- [Getting Started with Customs](https://github.com/xamionex/DarkwoodCustomizer/wiki/Getting-Started-with-Customs)
