@@ -33,7 +33,7 @@ The CustomLoot.json file defines what items an entity (like an enemy or containe
 }
 ```
 In this example:
-- The Dog entity’s loot table has been modified.
-- enabled is set to true, meaning the loot table will be used.
-- replace is true, so any default loot will be replaced with the specified loot.
+- The **loot table** of **dogs** has been **modified**.
+- **enabled** is set to **true**, meaning the **loot table will be used**.
+- **replace** is **true**, so any **default loot will be replaced** with the specified loot.
 - Two items have been defined: one that adds 1 lockpick with 100% chance, and another that adds 5 lockpicks with 50% chance.
