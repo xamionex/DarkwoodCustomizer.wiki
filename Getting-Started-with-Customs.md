@@ -1,4 +1,4 @@
-## Introduction to Customizing Darkwood using DarkwoodCustomizer
+## Introduction to Customizing DarkwoodCustomizer's Customs
 
 ### Darkwood's gameplay and configurations are controlled by JSON files, which are simple, human-readable data formats often used for configuration settings. These files contain information which the mod will edit the game's values with.
 
