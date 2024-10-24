@@ -10,6 +10,12 @@
 - [Crafting Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Crafting-Section)
 - [Generator Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Generator-Section)
 - [Hotkeys Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Hotkeys-Section)
+- [Inventories Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Inventories-Section)
+- [Items Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Items-Section)
+- [Loot Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Loot-Section)
+- [Player Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Player-Section)
+- [Random Inventories Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Random-Inventories-Section)
+- [Time Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Time-Section)
 
 ### Customs Guides
 - [Getting Started with Customs](https://github.com/xamionex/DarkwoodCustomizer/wiki/Getting-Started-with-Customs)
