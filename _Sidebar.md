@@ -19,6 +19,7 @@
 
 ### Customs Guides
 - [Getting Started with Customs](https://github.com/xamionex/DarkwoodCustomizer/wiki/Getting-Started-with-Customs)
+- [Custom Crafting Recipes](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Crafting-Recipes)
 - [Custom Items](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Items)
 - [Custom Items Variables](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Items-Variables)
 - [Custom Loot](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Loot)
