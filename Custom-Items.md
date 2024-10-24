@@ -85,7 +85,6 @@ The `CustomItems.json` file allows you to define and modify items in the game. I
 
 - Copy the entire file to `Customs/CustomItems.json` to customize items. Any changes will override default values while retaining functionality.
 - If you only want to change the name or description, you can copy the item entry and simplify it, keeping only the `name` and `description` fields.
-- For more detailed editing, refer to the GitHub wiki for additional fields and settings that you can manipulate.
 - Remember to validate your JSON format using a tool like VSCode or Notepad++ to avoid syntax errors.
 - [Items Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Items-Section)
 - [More Variables](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Items-Variables)
