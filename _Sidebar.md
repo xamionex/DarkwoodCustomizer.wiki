@@ -7,6 +7,7 @@
 - [!Mod Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/!Mod-Section)
 - [Camera Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Camera-Section)
 - [Characters Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Characters-Section)
+- [Crafting Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Crafting-Section)
 
 ### Customs Guides
 - [Getting Started with Customs](https://github.com/xamionex/DarkwoodCustomizer/wiki/Getting-Started-with-Customs)
