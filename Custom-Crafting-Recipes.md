@@ -42,7 +42,8 @@ In this example:
 ## Customizing Recipes
 
 To create or modify recipes:
-1. Copy an existing recipe from the `Config/ModDefaults/CustomCraftingRecipes.json` file. (and add it to your own (`Config/Customs/CustomCraftingRecipes.json`))
+1. Copy an existing recipe from the `Config/ModDefaults/CustomCraftingRecipes.json` file.
+   - (and add it to your own (`Config/Customs/CustomCraftingRecipes.json`))
 2. Change the **name** and **resource** field to the item you want to craft.
 3. Adjust **requiredlevel** to set the crafting level.
 4. Modify **givesamount** to change the output quantity.
