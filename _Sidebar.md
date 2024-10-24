@@ -9,6 +9,7 @@
 - [Characters Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Characters-Section)
 - [Crafting Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Crafting-Section)
 - [Generator Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Generator-Section)
+- [Hotkeys Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Hotkeys-Section)
 
 ### Customs Guides
 - [Getting Started with Customs](https://github.com/xamionex/DarkwoodCustomizer/wiki/Getting-Started-with-Customs)
