@@ -22,5 +22,6 @@
 - [Custom Crafting Recipes](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Crafting-Recipes)
 - [Custom Items](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Items)
 - [Custom Items Variables](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Items-Variables)
+- [Custom Characters](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Characters)
 - [Custom Random Inventories](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Random-Inventories)
 - [Custom Loot](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-Loot)
