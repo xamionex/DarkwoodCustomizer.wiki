@@ -1,0 +1,17 @@
+## Camera Configuration
+
+This section of the mod controls the camera settings. You can make changes without needing to restart the game.
+
+#### `Enable Section`
+- **Description**: Enables or disables the camera modification section of the mod.
+- **Type**: `Boolean`
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: Set this to `true` to activate the camera zoom functionality. If disabled, the camera will behave as in the base game.
+
+#### `Camera Zoom Factor`
+- **Description**: Adjusts the zoom level of the camera.
+- **Type**: `Single` (Decimal values allowed)
+- **Default Value**: `1`
+- **Example Value**: `0.75` (Zoomed out) or `1.5` (Zoomed in)
+- **Explanation**: Lower values zoom the camera out, giving a wider view of the environment. Higher values zoom the camera in, providing a closer perspective. Experiment with different values to find what works best for your gameplay experience.
