@@ -5,4 +5,4 @@ _This mod uses BepInEx for it's loader_
 2. Then put `DarkwoodCustomizer.dll` into `BepInEx/plugins/`
 3. The directory should look like this:\
 ![Game Folder](https://github.com/xamionex/DarkwoodCustomizer/raw/main/tutorial1.png)
-4. [Additionally download configuration manager here](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration-using-ConfigurationManager)
+4. (Optional) [Download configuration manager here](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration-using-ConfigurationManager)
