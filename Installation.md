@@ -1,7 +1,6 @@
 ## Installation
 
-This mod uses **BepInEx** for it's loader, you can [download BepInEx here](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2)\
-The mod was made on [BepInEx version 5.4.23.2](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2)
+This mod uses **BepInEx** for it's loader, you can [download BepInEx here](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2)
 
 1. Download BepInEx and unzip it into your game folder
 2. Then put this mod (DarkwoodCustomizer.dll) into BepInEx/plugins/
