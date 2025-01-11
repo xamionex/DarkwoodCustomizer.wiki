@@ -4,7 +4,9 @@ _(must be on versions above 1.3.4)_
 [Download Configuration Manager](https://github.com/BepInEx/BepInEx.ConfigurationManager/releases/download/v18.3/BepInEx.ConfigurationManager.BepInEx5_v18.3.zip)﻿
 
 1. Extract `BepInEx.ConfigurationManager.BepInEx5_v18.3.zip` into your game folder
-2. Press F1 in-game
+2. Resulting plugins folder should look like this:\
+![image](https://github.com/user-attachments/assets/29076b62-e0bf-4c37-83b8-ffb4c18fe631)
+3. Press F1 in-game
 - Note: You can configure everything except customs\
 Those you will have to edit manually, which I recommend reading [this wiki page for](https://github.com/xamionex/DarkwoodCustomizer/wiki/Getting-Started-with-Customs).
 
