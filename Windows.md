@@ -1,4 +1,4 @@
-## Installation
+## Windows Installation
 _This mod uses BepInEx for it's loader_
 
 1. [Download BepInEx](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2) and unzip it into your game folder
