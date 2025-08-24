@@ -28,7 +28,7 @@ This section of the mod controls the in-game UI/HUD elements. You can make chang
 - **Type**: `Boolean`
 - **Default Value**: `false`
 - **Example Value**: `true`
-- **Explanation**: Removes the lives display, creating a more minimal and immersive UI.
+- **Explanation**: Removes the lives display.
 
 #### `Disable Staminabar`
 - **Description**: Disables the stamina bar for immersion.
