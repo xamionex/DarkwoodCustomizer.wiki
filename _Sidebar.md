@@ -5,6 +5,7 @@
 
 ### Mod Sections
 - [!Mod Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/!Mod-Section)
+- [UI Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/UI-Section)
 - [Camera Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Camera-Section)
 - [Characters Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Characters-Section)
 - [Crafting Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Crafting-Section)
