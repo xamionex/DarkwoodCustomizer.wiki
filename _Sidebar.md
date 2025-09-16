@@ -10,6 +10,7 @@
 - [UI Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/UI-Section)
 - [Camera Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Camera-Section)
 - [Characters Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Characters-Section)
+- [Effects Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Effects-Section)
 - [Crafting Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Crafting-Section)
 - [Generator Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Generator-Section)
 - [Hotkeys Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Hotkeys-Section)
