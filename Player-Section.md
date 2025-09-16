@@ -16,6 +16,20 @@ This section allows you to customize various aspects of the player's abilities, 
 - **Example Value**: `720`
 - **Explanation**: A value of `370` is recommended for normal gameplay. Setting it to `720` allows you to see everything at once.
 
+#### `Player Sight Distance`
+* **Description**: Sets the player's sight range for normal vision.
+* **Type**: `Single`
+* **Default Value**: `3.4`
+* **Example Value**: `2.4`
+* **Explanation**: Adjust this to control how far the player can see with normal sight.
+
+#### `Player Eagle Eye Distance`
+* **Description**: Sets the player's sight range for farsight (eagle eye) mode.
+* **Type**: `Single`
+* **Default Value**: `5.2`
+* **Example Value**: `4.2`
+* **Explanation**: Adjust this to control how far the player can see when using farsight.
+
 #### `Cant Get Interrupted`
 - **Description**: Prevents the player from being stunned during gameplay.
 - **Type**: `Boolean`
