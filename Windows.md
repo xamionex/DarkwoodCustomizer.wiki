@@ -1,7 +1,7 @@
 ## Windows Installation
 _This mod uses BepInEx for it's loader_
 
-1. [Download BepInEx](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2) and unzip it into your game folder, if you're not sure which version [click here](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.2/BepInEx_win_x64_5.4.23.2.zip)
+1. [Download BepInEx](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.4) and unzip it into your game folder, if you're not sure which version [click here](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.4/BepInEx_win_x64_5.4.23.4.zip)
 2. The directory should look like this:\
 ![Game Folder](https://github.com/xamionex/DarkwoodCustomizer/raw/main/images/windows-directory.png)
 3. Then put `DarkwoodCustomizer.dll` into `BepInEx/plugins/`
