@@ -1,6 +1,6 @@
 ## Inventories Configuration
 
-This section allows you to modify the various inventory aspects of the game, including the workbench, general inventory, hotbar, and crafting window.
+This section allows you to modify the various inventory aspects of the game, including the workbench, general inventory, hotbar, crafting window, and trader windows.
 
 #### `Enable Workbench Modification`
 - **Description**: Activates the modification settings for the workbench.
@@ -85,6 +85,83 @@ This section allows you to modify the various inventory aspects of the game, inc
 - **Default Value**: `6`
 - **Example Value**: `8`
 - **Explanation**: Determines the vertical size of the hotbar. **Note**: Requires save reload to take effect.
+
+#### `Enable Trader Modification`
+- **Description**: Activates the modification settings for trader windows (buy, sell, inventory).
+- **Type**: `Boolean`
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: Set to `true` to customize the size and position of trader interfaces.
+
+#### `Trader Right Slots`
+- **Description**: Number of slots horizontally in the trader’s inventory grid.
+- **Type**: `Int32`
+- **Default Value**: `6`
+- **Example Value**: `8`
+- **Explanation**: Controls the width of the trader’s inventory panel.
+
+#### `Trader Down Slots`
+- **Description**: Number of slots vertically in the trader’s inventory grid.
+- **Type**: `Int32`
+- **Default Value**: `7`
+- **Example Value**: `9`
+- **Explanation**: Controls the height of the trader’s inventory panel.
+
+#### `TraderInventory Window X Offset`
+- **Description**: Horizontal pixel offset for the trader’s inventory window.
+- **Type**: `Single`
+- **Default Value**: `0`
+- **Example Value**: `50`
+- **Explanation**: Positive moves right, negative moves left.
+
+#### `TraderInventory Window Z Offset`
+- **Description**: Vertical pixel offset for the trader’s inventory window.
+- **Type**: `Single`
+- **Default Value**: `0`
+- **Example Value**: `-20`
+- **Explanation**: Positive moves up, negative moves down.
+
+#### `TraderSell Window X Offset`
+- **Description**: Horizontal pixel offset for the sell window.
+- **Type**: `Single`
+- **Default Value**: `0`
+- **Example Value**: `50`
+- **Explanation**: Positive moves right, negative moves left.
+
+#### `TraderSell Window Z Offset`
+- **Description**: Vertical pixel offset for the sell window.
+- **Type**: `Single`
+- **Default Value**: `0`
+- **Example Value**: `-20`
+- **Explanation**: Positive moves up, negative moves down.
+
+#### `TraderBuy Window X Offset`
+- **Description**: Horizontal pixel offset for the buy window.
+- **Type**: `Single`
+- **Default Value**: `0`
+- **Example Value**: `50`
+- **Explanation**: Positive moves right, negative moves left.
+
+#### `TraderBuy Window Z Offset`
+- **Description**: Vertical pixel offset for the buy window.
+- **Type**: `Single`
+- **Default Value**: `0`
+- **Example Value**: `-20`
+- **Explanation**: Positive moves up, negative moves down.
+
+#### `TraderClose Button X Offset`
+- **Description**: Horizontal pixel offset for the close button in trader UI.
+- **Type**: `Single`
+- **Default Value**: `0`
+- **Example Value**: `10`
+- **Explanation**: Positive moves right, negative moves left.
+
+#### `TraderClose Button Z Offset`
+- **Description**: Vertical pixel offset for the close button in trader UI.
+- **Type**: `Single`
+- **Default Value**: `0`
+- **Example Value**: `-10`
+- **Explanation**: Positive moves up, negative moves down.
 
 #### `Enable Crafting Modification`
 - **Description**: Activates the modification settings for the crafting window.

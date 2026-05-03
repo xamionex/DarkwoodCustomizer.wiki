@@ -1,6 +1,20 @@
 ## Crafting Configuration
 
-This section of the mod handles custom crafting recipes and how the mod interacts with items during crafting.
+This section of the mod handles custom crafting recipes, free crafting, and how the mod interacts with items during crafting.
+
+#### `Enable Crafting Recipes Modification`
+- **Description**: Enables or disables the custom crafting recipes system.
+- **Type**: `Boolean`
+- **Default Value**: `true`
+- **Example Value**: `false`
+- **Explanation**: Set this to `true` to allow the mod to load and apply custom crafting recipes from `CustomCraftingRecipes.json`. If disabled, only the base game recipes will be available.
+
+#### `Enable Free Crafting`
+- **Description**: Makes all crafting recipes cost nothing.
+- **Type**: `Boolean`
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: When enabled, you can craft any item without consuming materials. Works well with a hotkey (see Hotkeys section) for toggling on the fly.
 
 #### `Load Mod Defaults First`
 - **Description**: Determines if the mod’s default recipes are loaded before any custom ones.

@@ -15,3 +15,17 @@ This section of the mod controls the camera settings. You can make changes witho
 - **Default Value**: `1`
 - **Example Value**: `0.75` (Zoomed out) or `1.5` (Zoomed in)
 - **Explanation**: Lower values zoom the camera out, giving a wider view of the environment. Higher values zoom the camera in, providing a closer perspective. Experiment with different values to find what works best for your gameplay experience.
+
+#### `Disable Post FX`
+- **Description**: Disables post-processing effects for the camera.
+- **Type**: `Boolean`
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: When enabled, removes post‑processing effects (such as color grading, bloom, etc.) from the camera view. This can improve performance or give a cleaner visual look.
+
+#### `Disable Vignette`
+- **Description**: Disables the vignette effect around your vision.
+- **Type**: `Boolean`
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: Vignette darkens the edges of the screen. Enable this to remove that effect for a clearer, edge‑to‑edge view.

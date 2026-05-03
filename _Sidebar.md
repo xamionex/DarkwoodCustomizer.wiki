@@ -18,6 +18,7 @@
 - [Items Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Items-Section)
 - [Loot Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Loot-Section)
 - [Player Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Player-Section)
+- [Skills Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Skills-Section)
 - [Random Inventories Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Random-Inventories-Section)
 - [Time Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Time-Section)
 

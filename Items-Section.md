@@ -1,6 +1,6 @@
 ## Items Configuration
 
-This section allows you to modify the behavior of items and traps in the game, including recovery options and global stack sizes.
+This section allows you to modify the behavior of items and traps in the game, including recovery options, global stack sizes, and global durability.
 
 #### `Enable Section`
 - **Description**: Activates this section of the mod, allowing for modifications related to items and traps.
@@ -54,6 +54,20 @@ This section allows you to modify the behavior of items and traps in the game, i
 - **Default Value**: `50`
 - **Example Value**: `1000`
 - **Explanation**: Changes the maximum number of items that can be stacked together to the specified amount.
+
+#### `Enable Global Max Durability`
+- **Description**: Enables a uniform maximum durability for all items that have durability.
+- **Type**: `Boolean`
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: When set to `true`, every item’s maximum durability will be set to the value defined in `Global Max Durability`. This overrides individual item durability settings, including custom ones.
+
+#### `Global Max Durability`
+- **Description**: Specifies the global max durability for all items when `Enable Global Max Durability` is true.
+- **Type**: `Int32`
+- **Default Value**: `100`
+- **Example Value**: `500`
+- **Explanation**: All items that have durability will have their max durability set to this number. Useful for making tools and weapons last much longer or shorter.
 
 #### `Load Mod Defaults First`
 - **Description**: Determines the loading order of mod defaults versus custom configurations.
