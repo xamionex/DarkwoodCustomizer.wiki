@@ -11,28 +11,28 @@ The skills section allows you to manually enable or disable specific positive an
 
 > **Note**: This section was partially AI‑generated from decompiled game code. If something doesn't work correctly, please report it. Also, you *must* reload your save for skill changes to apply.
 
-#### Skills – Tier 1 Positive
+#### `Skills – Tier 1 Positive`
 - **`Enable Eagle Eye`**: Lets you see farther.
 - **`Enable Moth`**: Heal by standing next to electric light.
 - **`Enable Navigator`**: Learn your current location on the map.
 - **`Enable Mushroom Healing`**: Heal by eating mushrooms.
 
-#### Skills – Tier 2 Positive
+#### `Skills – Tier 2 Positive`
 - **`Enable Acid Blood`**: Your blood hurts enemies.
 - **`Enable Third Eye`**: See all around you for about a minute.
 - **`Enable Runner`**: Run without losing stamina for a short time.
 
-#### Skills – Tier 3 Positive
+#### `Skills – Tier 3 Positive`
 - **`Enable Careful Step`**: Prevents you from triggering traps once a day.
 - **`Enable Appetite`**: Restore health by eating wood.
 - **`Enable Scream`**: Scare off nearby enemies once a day.
 
-#### Skills – Tier 4 Positive
+#### `Skills – Tier 4 Positive`
 - **`Enable Adrenaline`**: Deal double melee damage when close to death.
 - **`Enable Vitality`**: Increases your vitality.
 - **`Enable Chameleon`**: Become invisible to enemies when staying still.
 
-#### Skills – Negative Traits
+#### `Skills – Negative Traits`
 - **`Enable Shadows`**: Staying in dark areas at night can be dangerous.
 - **`Enable Poison Vulnerability`**: Increased vulnerability to poison.
 - **`Enable Fearful`**: Sight gets worse when receiving damage.
