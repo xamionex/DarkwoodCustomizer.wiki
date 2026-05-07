@@ -21,7 +21,7 @@ This section of the mod handles custom crafting recipes, free crafting, and how 
 - **Type**: `Boolean`
 - **Default Value**: `true`
 - **Example Value**: `false`
-- **Explanation**: When set to `true`, the mod first loads its default recipes, and then your custom recipes are applied. Don’t worry about duplicates—any conflicts will be resolved by overwriting duplicates with the custom recipes.
+- **Explanation**: When set to `true`, the mod first loads its default recipes, and then your custom recipes are applied. Don’t worry about duplicates, any conflicts will be resolved by overwriting duplicates with the custom recipes.
 
 #### `Try to load unused items`
 - **Description**: Attempts to load unused items into crafting recipes.
