@@ -83,7 +83,7 @@ The `CustomItems.json` file allows you to define and modify items in the game. I
 
 ### Tips for Editing:
 
-- Copy the entire file to `Customs/CustomItems.json` to customize items. Any changes will override default values while retaining functionality.
+- Copy the entire file from `BepInEx/config/amione.DarkwoodCustomizer/ModDefaults/CustomItems.json` to `BepInEx/config/amione.DarkwoodCustomizer/Customs/CustomItems.json` to customize items. Any changes will override default values while retaining functionality.
 - If you only want to change the name or description, you can copy the item entry and simplify it, keeping only the `name` and `description` fields.
 - Remember to validate your JSON format using a tool like VSCode or Notepad++ to avoid syntax errors.
 - [Items Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Items-Section)

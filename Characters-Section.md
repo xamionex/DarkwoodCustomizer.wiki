@@ -2,7 +2,7 @@
 
 This section of the mod allows for customization of character behaviors.
 
-You can modify characters by editing the `Customs/CustomCharacters.json` file.
+You can modify characters by editing the `BepInEx/config/amione.DarkwoodCustomizer/Customs/CustomCharacters.json` file.
 
 #### `Enable Section`
 - **Description**: Enables or disables the character customization section.

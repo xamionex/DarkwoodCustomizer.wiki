@@ -12,6 +12,7 @@
 * **repairable**: *bool* - Specifies if the item can be repaired.
 * **flamethrowerdrag**: *float* - Applies only to flamethrowers.
 * **flamethrowercontactDamage**: *int* - Applies only to flamethrowers.
+* **flamethrowerBurnDamage**: *float* - Applies only to flamethrowers, changes the burn damage per tick.
 * **damage**: *int* - Indicates the damage output of the item.
 * **clipSize**: *int* - Defines the maximum ammo capacity for the weapon.
 * **value**: *int* - Represents the item's selling price.
@@ -23,6 +24,13 @@
 * **aimDontSlow**: *bool* - *untested* - Likely allows normal aiming and movement.
 * **aimFOV**: *float* - *untested* - Possibly changes the field of view when aiming.
 * **fireRate**: *int* - *untested* - Likely adjusts the firing rate of the weapon.
+* **InfiniteDurability**: *bool* - When true, the item never loses durability (prevents durability drain from applying).
+* **requirements**: *object* - Lists the items required for repairs, format: `{ "itemId": amount }`. The amount is the durability amount for items with durability, otherwise the item count.
+* **rottenItem**: *string* - Item ID the item rots into (used by mushrooms).
+* **rottenItemMaxAmount**: *int* - Max stack amount of the rotten item.
+* **rottenItemStackable**: *bool* - Whether the rotten item can be stacked.
+* **rottenItemValue**: *int* - Selling price of the rotten item.
+* **rottenItemExpValue**: *int* - Experience awarded by the rotten item.
 
 ## Untested Variables
 * **activateSound**: *data*

@@ -1,7 +1,7 @@
 ## !Mod Section Explained
 
 Thank you for downloading my mod! Each configuration option is explained in the description above it within the config file.\
-If a config doesn’t have a comment, it’s likely from a previous version.\
+If a config doesn't have a comment, it's likely from a previous version.\
 You can also check the [GitHub wiki](https://github.com/xamionex/DarkwoodCustomizer/wiki) for further help, particularly for using the custom features (e.g., JSON).
 
 ### Configuration Options
@@ -16,7 +16,7 @@ You can also check the [GitHub wiki](https://github.com/xamionex/DarkwoodCustomi
 #### `Version`
 - **Description**: Displays the current version of the mod.
 - **Type**: `String` (Read-only)
-- **Default Value**: `1.4.6`
+- **Default Value**: `1.6.4`
 - **Explanation**: This is a static value showing the version of the mod you're using. You cannot modify this value.
 
 #### `Enable Debug Logs`

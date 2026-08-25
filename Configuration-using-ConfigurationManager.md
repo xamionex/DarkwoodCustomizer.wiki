@@ -1,9 +1,9 @@
 ## Configuration using Configuration Manager
 _(must be on versions above 1.3.4)_
 
-[Download Configuration Manager](https://github.com/BepInEx/BepInEx.ConfigurationManager/releases/download/v18.3/BepInEx.ConfigurationManager.BepInEx5_v18.3.zip)﻿
+[Download Configuration Manager](https://github.com/BepInEx/BepInEx.ConfigurationManager/releases/download/v19.0/BepInEx.ConfigurationManager_BepInEx5_v19.0.zip)﻿
 
-1. Extract `BepInEx.ConfigurationManager.BepInEx5_v18.3.zip` into your game folder
+1. Extract `BepInEx.ConfigurationManager.BepInEx5_v19.0.zip` into your game folder
 2. Resulting plugins folder should look like this:\
 ![image](https://github.com/user-attachments/assets/29076b62-e0bf-4c37-83b8-ffb4c18fe631)
 3. Press F1 in-game

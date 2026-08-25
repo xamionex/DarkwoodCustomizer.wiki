@@ -33,9 +33,9 @@ This section allows you to customize various aspects of the player's abilities, 
 #### `Cant Get Interrupted`
 - **Description**: Prevents the player from being stunned during gameplay.
 - **Type**: `Boolean`
-- **Default Value**: `true`
-- **Example Value**: `false`
-- **Explanation**: If enabled, your cursor will reset color, indicating you're charged, but this won’t show visually.
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: If enabled, you can't get stunned, your cursor will reset color but remember that you're still charged, it just doesn't show it.
 
 #### `Max Stamina`
 - **Description**: Sets the maximum stamina for the player.
