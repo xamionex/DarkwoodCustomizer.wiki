@@ -29,3 +29,17 @@ This section of the mod provides cheat options. You can make changes without nee
 - **Default Value**: `Ctrl + G`
 - **Example Value**: `Ctrl + G` or `Alt + I`
 - **Explanation**: Press this key combination in-game to spawn the specified item with the defined amount.
+
+#### `Spawn Character with Name`
+- **Description**: Specifies the character (enemy) ID to be spawned when the cheat is triggered.
+- **Type**: `String`
+- **Default Value**: `""` (empty)
+- **Example Value**: `"Dog"` or `"ChomperRed"`
+- **Explanation**: Enter the internal character ID you want to spawn around the player when using the spawn character cheat. Any prefab under `Prefabs/Characters` works, for example `Banshee`, `HumanSpider`, `Swamper1`, `Redneck02` or `FakeChars/NightWorms_01`.
+
+#### `Spawn Character`
+- **Description**: Toggle that spawns the character specified above around the player.
+- **Type**: `Boolean`
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: Set this to `true` to spawn the character specified above. The character appears around the player at a distance and will behave like a normally spawned enemy. The toggle resets back to `false` after the spawn attempt, and the result is logged to the BepInEx log.

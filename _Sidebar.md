@@ -2,6 +2,7 @@
 - [Installation](https://github.com/xamionex/DarkwoodCustomizer/wiki/Installation)
 - [Configuration using the Manager](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration-using-ConfigurationManager)
 - [Manual Configuration](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration)
+- [Custom UI](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-UI)
 
 ### Mod Sections
 - [!Mod Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/!Mod-Section)
