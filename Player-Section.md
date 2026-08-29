@@ -107,12 +107,26 @@ This section allows you to customize various aspects of the player's abilities, 
 - **Example Value**: `true`
 - **Explanation**: If enabled, the player cannot be harmed.
 
+#### `Invisible`
+- **Description**: Makes the player invisible to creatures.
+- **Type**: `Boolean`
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: When enabled, creatures stop attacking you and ignore you entirely. Your character becomes translucent. Can be toggled in-game with the `Toggle Invisible` hotkey (default `Shift + I`) from the Hotkeys section. Applies live, no save reload needed.
+
 #### `Enable Noclip`
 - **Description**: Lets the player pass through walls and obstacles.
 - **Type**: `Boolean`
 - **Default Value**: `false`
 - **Example Value**: `true`
 - **Explanation**: When enabled, you can move freely through geometry. Useful for debugging or exploration.
+
+#### `Can see behind walls`
+- **Description**: Lets the player see creatures and objects behind walls.
+- **Type**: `Boolean`
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: Your vision is no longer blocked by walls, you can see what is behind them. Applies live, no save reload needed.
 
 #### `Walk Speed`
 - **Description**: Sets the player's walk speed.

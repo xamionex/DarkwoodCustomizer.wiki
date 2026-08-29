@@ -10,14 +10,15 @@ Every window can be moved by dragging its title bar and resized by dragging the 
 
 ### F2: Customizer
 
-Opens a window with a tab for every config section of the mod (Items, Inventories, Player, Time, Cheats, etc.). Every config option can be changed live from this menu:
+Opens a window with a tab for every config section of the mod (Items, Inventories, Player, Time, Enemies, etc.). The Cheats section is not shown here, its options can be set in the config file or with the ConfigurationManager. Every other config option can be changed live from this menu:
 
 - Booleans are toggles.
 - Numbers are text fields, values apply as you type.
 - Strings are text fields.
+- Each setting has a `?` button. Click it to pin the setting's description in the info bar at the bottom of the window, click again to clear it.
 - Hotkeys have a Change button: click it, then press the new key combination. Press modifier keys and the main key together or in sequence, then release all of them to commit. Modifiers (Ctrl, Shift, Alt) are detected automatically regardless of press order. Esc cancels.
 
-The window is 570px wide, centered, and takes up 75% of the screen height. All section tabs are visible at once, no scrolling needed for the tab bar. The item giving options (`Give Item with Name`, `Give Item Amount`, `Give Item Button`) are hidden from the Cheats tab since they are replaced by the F3 item spawner, and the `Save Cursor Position` hotkey only appears in the enemy spawner window.
+The window is 570px wide, centered, and takes up 75% of the screen height. All section tabs are visible at once, no scrolling needed for the tab bar. The `Save Cursor Position` hotkey only appears in the enemy spawner window.
 
 Changes are saved to the config file the same way as editing it manually. This menu is a live editor for the whole mod; the config file, the ConfigurationManager and this menu all edit the same values.
 
@@ -42,7 +43,7 @@ Same size as the other menus. A dedicated character menu with:
 
 The quick spawn grid only shows prefabs that carry a `Character` component, since those are the ones that can be spawned this way. Spawns at the saved position use the same setup as the game's own spawner (waypoints, save tracking).
 
-The spawn feature also exists as config options in the `Cheats` section (`Spawn Character with Name` and `Spawn Character`), for people who do not use the in-game menu.
+The spawn feature also exists as config options in the `Cheats` section (`Spawn Character with Name` and `Spawn Character`), for people who do not use the in-game menu. The Cheats section is edited in the config file or with the ConfigurationManager, it is not shown in the F2 menu.
 
 ### F5: Player Effect Manager
 
@@ -97,5 +98,6 @@ Each inventory window lists every slot with its item ID and amount. Clicking a s
 | Open UI Manager | F7 |
 | Open Inventory Editor | F8 |
 | Save Cursor Position | Shift + F4 |
+| Toggle Invisible | Shift + I |
 
 All of these are rebindable in the `Hotkeys` section of the config, and also editable live in the F2 menu under the Hotkeys tab. The `Save Cursor Position` binding can additionally be changed directly in the F4 enemy spawner window.

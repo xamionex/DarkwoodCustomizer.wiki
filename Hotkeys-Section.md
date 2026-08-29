@@ -99,3 +99,10 @@ This section allows you to customize the keyboard shortcuts for various mod feat
 - **Default Value**: `F8`
 - **Example Value**: `I`
 - **Explanation**: Opens three windows for the hotbar, the player inventory and any currently opened container. Slots can be selected and edited (item ID and amount), cleared, and slots can be added or removed. All changes apply live. The game keeps running while the windows are open, press `F8` or `Esc` to close them.
+
+#### `Toggle Invisible`
+- **Description**: Toggles the Invisible cheat on or off.
+- **Type**: `KeyboardShortcut`
+- **Default Value**: `I + LeftShift`
+- **Example Value**: `V + LeftShift`
+- **Explanation**: When toggled on, creatures stop attacking you and ignore you entirely, and your character becomes translucent. This toggles the `Invisible` option in the Player section. The Player section must be enabled for the effect to apply.

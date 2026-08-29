@@ -6,7 +6,7 @@
 
 ### Mod Sections
 - [!Mod Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/!Mod-Section)
-- [MISC Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/MISC-Section)
+- [Enemies Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Enemies-Section)
 - [Cheats Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Cheats-Section)
 - [UI Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/UI-Section)
 - [Camera Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Camera-Section)
