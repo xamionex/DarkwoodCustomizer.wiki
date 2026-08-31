@@ -1,3 +1,8 @@
+# Notice: This is no longer needed above versions 1.6.6, read below
+
+The mod has it's own custom UI accessible by pressing F2-8 in-game
+[Read about it here](https://github.com/xamionex/DarkwoodCustomizer/wiki/Custom-UI)
+
 ## Configuration using Configuration Manager
 _(must be on versions above 1.3.4)_
 
