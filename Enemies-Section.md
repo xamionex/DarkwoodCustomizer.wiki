@@ -28,7 +28,7 @@ This section of the mod lets you control how creatures spawn and behave. Most op
 - **Type**: `Single`
 - **Default Value**: `1`
 - **Example Value**: `2` (double the enemies) or `0.5` (half the enemies)
-- **Explanation**: The night is divided into scenarios, each with a fixed set of enemies. This option multiplies how many of each enemy type a night scenario can spawn, which is the real limit on how many creatures appear during a night. `1` is the default. Applies live, no save reload needed.
+- **Explanation**: The night is divided into scenarios, each with a fixed set of enemy types. This option multiplies how many of each type can spawn, and each spawn tick spawns that many creatures spread across all the scenario's types, so every creature type gets a fair share. `1` is the default. Applies live, no save reload needed.
 
 #### `Creature Enemy Multiplier During Daytime`
 - **Description**: Multiplies the amount of creatures each day biome spawns.

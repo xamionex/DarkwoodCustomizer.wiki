@@ -37,7 +37,7 @@ A dedicated character menu with:
 - A `Spawn on saved position` toggle. When enabled, the character spawns at the position you saved with the Save Cursor Position key (default Shift + F4) instead of at a random spot around the player.
 - The `Save Cursor Position` hotkey editor is shown right in this window, with a Save now button next to the saved position display when the toggle is on.
 - A character ID text field and a Spawn button.
-- A quick spawn grid of common enemies. Clicking a name spawns it right away.
+- A quick spawn grid of common enemies with a search box. Clicking a name spawns it right away.
 
 The quick spawn grid only shows prefabs that carry a `Character` component, since those are the ones that can be spawned this way. Spawns at the saved position use the same setup as the game's own spawner (waypoints, save tracking).
 
@@ -61,8 +61,10 @@ Two separate windows so they can be moved and resized independently.
 
 - The Custom Data window lists the JSON files the mod loads: Custom Items, Custom Crafting Recipes, Custom Characters, Custom Character Effects, Custom Random Inventories and Custom Loot.
 - Clicking a file loads it into the Custom Data Editor window as a structured editor, not raw text. It lists the top level keys of the file (item IDs, character names, etc.); clicking one opens its properties. Each property is edited with the right control for its type: toggles for booleans, text fields for numbers and strings.
+- The top level key list has a search box to filter it, useful when a file has many entries.
+- Each property has a `?` button. Click it to pin the property's description in the info bar of the window, click again to clear it. Descriptions cover the Custom Items, Custom Characters, Custom Character Effects, Custom Crafting Recipes, Custom Random Inventories and Custom Loot properties.
 - New top level keys can be added with the Add button, and each file type gets a sensible template for its new keys (items get name/description, characters get health/speed/attacks, loot gets enabled/replace/items, etc.). A selected key can be deleted.
-- For Custom Items, the sidebar shows an "Available keys" picker listing every known item property that is not in the selected item yet, so any wiki property can be added with one click.
+- For Custom Items, the sidebar shows an "Available keys" picker listing every known item property that is not in the selected item yet, so any wiki property can be added with one click. The picker has its own search box.
 - Special nested lists get a sub-picker instead of raw JSON text: Custom Loot `items`, Custom Random Inventories `presets`, Custom Characters `Attacks` and Custom Crafting Recipes `requirements`. The sub-picker shows each entry as editable rows (item ID, min/max amount, chance for loot and random inventories; damage and barricade damage for attacks; item and amount for requirements) with add and remove buttons.
 - The sub-picker stays open when you switch items in the sidebar: it re-targets to the newly selected key, keeping the same property (items, presets, Attacks, requirements) open on the new item.
 - Save writes the file, Reload re-reads it from disk.
