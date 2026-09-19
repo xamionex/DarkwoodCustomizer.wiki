@@ -9,6 +9,5 @@ _This mod uses BepInEx for it's loader_
 2. The directory should look like this:\
 ![Game Folder](https://github.com/xamionex/DarkwoodCustomizer/raw/main/images/windows-directory.png)
 3. Then put `DarkwoodCustomizer.dll` into `BepInEx/plugins/`
-4. (Optional) [Download configuration manager here](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration-using-ConfigurationManager)
-5. Resulting plugins folder should look like this:\
+4. Resulting plugins folder should look like this:\
 ![image](https://github.com/xamionex/DarkwoodCustomizer/raw/main/images/windows-plugin-directory.png)

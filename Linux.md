@@ -9,8 +9,7 @@ _This mod uses BepInEx for it's loader_
 ![Properties](https://github.com/xamionex/DarkwoodCustomizer/raw/main/images/linux-properties.png)\
 ![Permissions](https://github.com/xamionex/DarkwoodCustomizer/raw/main/images/linux-permissions.png)
 4. Then put `DarkwoodCustomizer.dll` into `BepInEx/plugins/`
-5. (Optional) [Download configuration manager here](https://github.com/xamionex/DarkwoodCustomizer/wiki/Configuration-using-ConfigurationManager)
-6. Resulting plugins folder should look like this:\
+5. Resulting plugins folder should look like this:\
 ![image](https://github.com/xamionex/DarkwoodCustomizer/raw/main/images/linux-plugin-directory.png)
-7. If running the game on steam you need to add this to your launch options:\
+6. If running the game on steam you need to add this to your launch options:\
 `./run_bepinex.sh ./Darkwood.x86_64 && echo "%command%"`
