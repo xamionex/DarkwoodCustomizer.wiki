@@ -2,6 +2,8 @@
 
 This section of the mod controls the in-game UI/HUD elements. You can make changes without needing to restart the game.
 
+In the F2 menu this is the `UI` group of the combined `Camera & UI` tab, next to the `Camera` group.
+
 #### `Enable Section`
 - **Description**: Enables or disables the UI modification section of the mod.
 - **Type**: `Boolean`

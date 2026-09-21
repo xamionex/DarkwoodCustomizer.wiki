@@ -2,6 +2,8 @@
 
 This section of the mod controls the camera settings. You can make changes without needing to restart the game.
 
+In the F2 menu this is the `Camera` group of the combined `Camera & UI` tab, next to the `UI` group.
+
 #### `Enable Section`
 - **Description**: Enables or disables the camera modification section of the mod.
 - **Type**: `Boolean`

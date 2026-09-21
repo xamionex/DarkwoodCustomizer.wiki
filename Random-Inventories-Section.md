@@ -2,6 +2,8 @@
 
 This section allows you to customize the items available in random inventories and those offered by traders in the game.
 
+In the in-game UI the `Enable Section` toggle and the note are shown in the `Custom Random Inventories` window of the custom data editor (F6), above the Save and Reload buttons.
+
 #### `Enable Section`
 - **Description**: Activates this section of the mod, allowing for modifications related to random inventories.
 - **Type**: `Boolean`

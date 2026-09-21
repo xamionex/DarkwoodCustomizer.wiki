@@ -10,15 +10,36 @@ Every window can be moved by dragging its title bar and resized by dragging the 
 
 ### F2: Customizer
 
-Opens a window with a tab for every config section of the mod (Items, Inventories, Player, Time, Enemies, etc.). The Cheats section is not shown here, its options can be set in the config file or with the ConfigurationManager. Every other config option can be changed live from this menu:
+Opens a window with a tab for every config section of the mod. Every config option can be changed live from this menu:
 
 - Numbers and strings are text fields; number values apply as you type.
 - Each setting has a `?` button. Click it to pin the setting's description in the info bar of the window, click again to clear it.
+- Each setting has a `Reset` button that puts it back to the default value it ships with.
 - Hotkeys have a Change button: click it, then press the new key combination. Press modifier keys and the main key together or in sequence, then release all of them to commit. Modifiers (Ctrl, Shift, Alt) are detected automatically regardless of press order. Esc cancels.
+
+Every tab is split into named groups with a divider line, so related settings stay together:
+
+| Tab | Groups |
+| --- | --- |
+| `!Mod` | no split |
+| `Items & Crafting` | Crafting, Stack Sizes, Durability |
+| `Inventories` | Toggles, Slots, Positioning |
+| `Player` | General, Stats, Stamina, Health, Speed, Cheats |
+| `Skills` | master switch and README on top, then one group per tier |
+| `Time` | Toggles, Time Flow, Change Time |
+| `Generator` | no split |
+| `Camera & UI` | Camera, UI |
+| `Enemies` | Toggles, Spawn Chances, Spawn Multiplier |
+| `Hotkeys` | Cheats, Menus |
+| `Loot` | General, Mushrooms, Loot |
+| `Defenses` | General, Barricades, Beartraps, Chaintraps |
+
+The custom file sections are no longer F2 tabs. `Characters`, `Effects`, `Custom Random Inventories` and the crafting recipe options moved to the matching window in the custom data editor (F6), where their loading toggle and readme sit above the Save and Reload buttons. Applying and removing effects is done in the effect manager (F5). Trap recovery settings moved into the `Defenses` tab, `Enable Free Crafting` moved into `Items & Crafting`.
 
 The `Save Cursor Position` hotkey only appears in the enemy spawner window.
 
 Changes are saved to the config file the same way as editing it manually. This menu is a live editor for the whole mod; the config file, the ConfigurationManager and this menu all edit the same values.
+
 
 ### F3: Item Spawner
 
@@ -48,25 +69,29 @@ The spawn feature also exists as config options in the `Cheats` section (`Spawn 
 A menu listing every effect type in the game:
 
 - Each row has duration, modifier and interval fields plus Apply and Remove buttons.
+- Each field has a `?` button that pins its description in the info bar, and the header `?` explains the manager itself.
 - Active effects are marked in green.
-- A Remove All button clears every effect from the player.
+- A Remove All button in the top right clears every effect from the player.
 
 Duration `0` means the effect never expires (a duration of 0 is permanent by design, this is how the game treats it). What the modifier does depends on the effect type, for example `speed` with modifier `2` doubles movement speed. The Remove button removes the effect entirely; setting duration to 0 keeps it forever instead.
 
-Effects applied from this menu are also covered by the mod's `Effects` config section, which offers the same Apply/Remove toggles as config options (`Effect Type`, `Effect Duration`, `Effect Modifier`, `Effect Interval`, `Apply Effect`, `Remove Effect`, `Remove All Effects`).
+The `Effects` config section from older versions is not shown in F2 anymore. Applying and removing effects is done here, and the section toggle plus its note live in the `Custom Character Effects` window of the custom data editor (F6) above the Save and Reload buttons.
 
 ### F6: Custom Data
 
 Two separate windows so they can be moved and resized independently.
 
 - The Custom Data window lists the JSON files the mod loads: Custom Items, Custom Crafting Recipes, Custom Characters, Custom Character Effects, Custom Random Inventories and Custom Loot.
-- Clicking a file loads it into the Custom Data Editor window as a structured editor, not raw text. It lists the top level keys of the file (item IDs, character names, etc.); clicking one opens its properties. Each property is edited with the right control for its type: toggles for booleans, text fields for numbers and strings.
+- Clicking a file loads it into the Custom Data Editor window as a structured editor, not raw text. Its settings are shown on top above the Save and Reload buttons: the loading toggle of that file (for example `Enable Section`) and its readme/note, the same rows that exist in the config file.
+- Below that, it lists the top level keys of the file (item IDs, character names, etc.); clicking one opens its properties. Each property is edited with the right control for its type: toggles for booleans, text fields for numbers and strings.
 - The top level key list has a search box to filter it, useful when a file has many entries.
 - Each property has a `?` button. Click it to pin the property's description in the info bar of the window, click again to clear it. Descriptions cover the Custom Items, Custom Characters, Custom Character Effects, Custom Crafting Recipes, Custom Random Inventories and Custom Loot properties.
 - New top level keys can be added with the Add button, and each file type gets a sensible template for its new keys (items get name/description, characters get health/speed/attacks, loot gets enabled/replace/items, etc.). A selected key can be deleted.
 - For Custom Items, the sidebar shows an "Available keys" picker listing every known item property that is not in the selected item yet, so any wiki property can be added with one click. The picker has its own search box.
-- Special nested lists get a sub-picker instead of raw JSON text: Custom Loot `items`, Custom Random Inventories `presets`, Custom Characters `Attacks` and Custom Crafting Recipes `requirements`. The sub-picker shows each entry as editable rows (item ID, min/max amount, chance for loot and random inventories; damage and barricade damage for attacks; item and amount for requirements) with add and remove buttons.
-- The sub-picker stays open when you switch items in the sidebar: it re-targets to the newly selected key, keeping the same property (items, presets, Attacks, requirements) open on the new item.
+- Special nested lists get a structured sub-editor instead of raw JSON text: Custom Loot `items`, Custom Random Inventories `presets`, Custom Characters `Attacks` and `requirements` (for both Custom Crafting Recipes and Custom Items) show each entry as editable rows (item ID, min/max amount, chance for loot and random inventories; damage and barricade damage for attacks; item and amount for requirements) with add and remove buttons and a `?` button per field.
+- Every other nested object or array opens in the generic nested editor too, so no property is ever edited as raw JSON. Objects show one row per key, lists one row per item, and nested values open in place with a `Back` button and the current path shown in the header.
+- Nested editors close when you switch to another key or another file in the sidebar, and they never write new keys into a file by themselves. A property is only added when you add it on purpose with the Add button or the available keys picker.
+- The info bar in the editor window shows the description of whatever `?` button you clicked, including the nested editor fields.
 - Save writes the file, Reload re-reads it from disk.
 
 These are the same files as the `Customs` folder, so this is an in-game alternative to editing them with a text editor.

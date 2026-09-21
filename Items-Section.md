@@ -1,45 +1,22 @@
-## Items Configuration
+## Items & Crafting Configuration
 
-This section allows you to modify the behavior of items and traps in the game, including recovery options, global stack sizes, and global durability.
+This section allows you to modify the behavior of items in the game, including global stack sizes, global durability and free crafting. Trap recovery moved to the [Defenses Section](https://github.com/xamionex/DarkwoodCustomizer/wiki/Defenses-Section).
+
+In the F2 menu this section is shown as `Items & Crafting` with three groups: `Crafting`, `Stack Sizes` and `Durability`.
 
 #### `Enable Section`
-- **Description**: Activates this section of the mod, allowing for modifications related to items and traps.
+- **Description**: Activates this section of the mod, allowing for modifications related to items.
 - **Type**: `Boolean`
 - **Default Value**: `true`
 - **Example Value**: `false`
-- **Explanation**: Changes in this section will require a save reload, except for trap recoveries.
+- **Explanation**: Changes in this section will require a save reload. This only covers the global stack size and durability options below, loading the values from `CustomItems.json` is controlled by the `Enable Section` of the `CustomItems` config section instead.
 
-#### `BearTrap Recovery`
-- **Description**: Enables the recovery option for bear traps.
+#### `Enable Free Crafting`
+- **Description**: Makes all crafting recipes cost nothing.
 - **Type**: `Boolean`
-- **Default Value**: `true`
-- **Example Value**: `false`
-- **Explanation**: Set to `true` to allow bear traps to be recovered when disarmed.
-
-#### `BearTrap Recover Items`
-- **Description**: Determines what items are received upon disarming a bear trap.
-- **Type**: `Boolean`
-- **Default Value**: `true`
-- **Example Value**: `false`
-- **Explanation**: 
-  - **`false`**: Disarming a bear trap gives back a bear trap.
-  - **`true`**: Disarming a bear trap gives 3 scrap metal instead.
-
-#### `ChainTrap Recovery`
-- **Description**: Enables the recovery option for chain traps.
-- **Type**: `Boolean`
-- **Default Value**: `true`
-- **Example Value**: `false`
-- **Explanation**: Set to `true` to allow chain traps to be recovered when disarmed.
-
-#### `ChainTrap Recover Items`
-- **Description**: Determines what items are received upon disarming a chain trap.
-- **Type**: `Boolean`
-- **Default Value**: `true`
-- **Example Value**: `false`
-- **Explanation**: 
-  - **`false`**: Disarming a chain trap gives back a chain trap.
-  - **`true`**: Disarming a chain trap gives 2 scrap metal instead.
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: When enabled, you can craft any item without consuming materials. Works well with a hotkey (see Hotkeys section) for toggling on the fly.
 
 #### `Enable Global Stack Size`
 - **Description**: Enables a uniform stack size for all items in the game.

@@ -2,6 +2,8 @@
 
 This section of the mod handles custom crafting recipes, free crafting, and how the mod interacts with items during crafting.
 
+In the in-game UI the recipe options are shown in the `Custom Crafting Recipes` window of the custom data editor (F6), above the Save and Reload buttons. `Enable Free Crafting` is part of the `Items & Crafting` tab in the F2 menu.
+
 #### `Enable Crafting Recipes Modification`
 - **Description**: Enables or disables the custom crafting recipes system.
 - **Type**: `Boolean`

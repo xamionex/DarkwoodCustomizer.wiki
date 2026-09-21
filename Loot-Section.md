@@ -2,6 +2,8 @@
 
 This section allows you to modify the loot tables for inventories in the game, enabling custom items and replacing base game items, plus respawning of mushrooms and loot.
 
+In the in-game UI the `Enable Section` toggle and the note are shown in the `Custom Loot` window of the custom data editor (F6), above the Save and Reload buttons. The mushroom and loot respawn options are in the `Loot` tab of the F2 menu.
+
 #### `Enable Section`
 - **Description**: Activates this section of the mod, allowing for modifications related to loot.
 - **Type**: `Boolean`

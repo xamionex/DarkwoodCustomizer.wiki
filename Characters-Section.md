@@ -2,6 +2,8 @@
 
 This section of the mod allows for customization of character behaviors.
 
+In the in-game UI the `Enable Section` toggle and the note are shown in the `Custom Characters` window of the custom data editor (F6), above the Save and Reload buttons.
+
 You can modify characters by editing the `BepInEx/config/amione.DarkwoodCustomizer/Customs/CustomCharacters.json` file.
 
 #### `Enable Section`

@@ -60,7 +60,23 @@ This section of the mod lets you modify barricades (windows and doors) and traps
 - **Example Value**: `true`
 - **Explanation**: When enabled, only the player can damage barricaded windows and doors. Explosions are also blocked.
 
-### Traps
+### Beartraps
+
+#### `BearTrap Recovery`
+- **Description**: Enables the recovery option for bear traps.
+- **Type**: `Boolean`
+- **Default Value**: `true`
+- **Example Value**: `false`
+- **Explanation**: Set to `true` to allow bear traps to be recovered when disarmed. Moved here from the Items section in 1.7.2.
+
+#### `BearTrap Recover Items`
+- **Description**: Determines what items are received upon disarming a bear trap.
+- **Type**: `Boolean`
+- **Default Value**: `true`
+- **Example Value**: `false`
+- **Explanation**: 
+  - **`false`**: Disarming a bear trap gives back a bear trap.
+  - **`true`**: Disarming a bear trap gives 3 scrap metal instead.
 
 #### `Enable BearTrap Damage Modification`
 - **Description**: Enables the beartrap damage override.
@@ -89,6 +105,24 @@ This section of the mod lets you modify barricades (windows and doors) and traps
 - **Default Value**: `30`
 - **Example Value**: `10`
 - **Explanation**: Only applies when the beartrap auto recharge is enabled above.
+
+### Chaintraps
+
+#### `ChainTrap Recovery`
+- **Description**: Enables the recovery option for chain traps.
+- **Type**: `Boolean`
+- **Default Value**: `true`
+- **Example Value**: `false`
+- **Explanation**: Set to `true` to allow chain traps to be recovered when disarmed. Moved here from the Items section in 1.7.2.
+
+#### `ChainTrap Recover Items`
+- **Description**: Determines what items are received upon disarming a chain trap.
+- **Type**: `Boolean`
+- **Default Value**: `true`
+- **Example Value**: `false`
+- **Explanation**: 
+  - **`false`**: Disarming a chain trap gives back a chain trap.
+  - **`true`**: Disarming a chain trap gives 2 scrap metal instead.
 
 #### `Enable ChainTrap Damage Modification`
 - **Description**: Enables the chaintrap damage override.

@@ -2,6 +2,8 @@
 
 The skills section allows you to manually enable or disable specific positive and negative traits. **Important:** Enabling `Enable modification of skills` will disable all skills by default. You must then individually turn on the skills you want.
 
+In the F2 menu all skill tiers are shown together in a single `Skills` tab. The master switch and the README are the casual group, and below the divider every tier keeps its own title (for example `Skills - Tier 1 - Positive`).
+
 #### `Enable modification of skills`
 - **Description**: Master switch for the skills system.
 - **Type**: `Boolean`
@@ -9,7 +11,7 @@ The skills section allows you to manually enable or disable specific positive an
 - **Example Value**: `true`
 - **Explanation**: Set to `true` to take control of skill assignment. All skills will be removed initially, and you need to enable each desired skill using the options below. **Requires save reload** to take effect.
 
-> **Note**: This section was partially AI-generated from decompiled game code. If something doesn't work correctly, please report it. Also, you *must* reload your save for skill changes to apply.
+> **Note**: You *must* reload your save for skill changes to apply.
 
 #### `Skills - Tier 1 - Positive`
 - **`Enable Eagle Eye`**: Lets you see farther.

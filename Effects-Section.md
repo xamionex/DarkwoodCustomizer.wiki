@@ -2,6 +2,8 @@
 
 This section of the mod allows for customization of character effects.
 
+In the in-game UI the `Enable Section` toggle and the note are shown in the `Custom Character Effects` window of the custom data editor (F6), above the Save and Reload buttons. Applying and removing effects on the player is done in the effect manager (F5).
+
 You can modify effects by editing the `BepInEx/config/amione.DarkwoodCustomizer/Customs/CustomCharacterEffects.json` file.
 
 #### `Enable Section`

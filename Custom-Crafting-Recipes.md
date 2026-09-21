@@ -6,6 +6,8 @@
 
 The `CustomCraftingRecipes.json` file defines the crafting recipes for various items in the game. Each recipe includes details about the level required to craft it, the output item, and the necessary resources. The format consists of several key fields:
 
+- **enabled**: Whether this entry is applied at all. Missing means enabled. The entries the mod writes for the game's own recipes are saved disabled, so they do nothing until you enable them.
+- **replace**: `true` (default, and what the mod always did before this flag existed) replaces the recipe the game has for that item with yours, so only yours shows up in the workbench. Set it to `false` to keep the game's recipe and add yours next to it, so both can be crafted.
 - **requiredlevel**: The level required to craft the item.
 - **resource**: The item that will be produced by the crafting recipe.
 - **givesamount**: The quantity of the resource that is produced.
@@ -68,3 +70,32 @@ In this recipe:
 - Ensure that all item names used in **requirements** match the item IDs defined in your game.
 - You can add multiple recipes in the same `CustomCraftingRecipes.json` file by separating each recipe with a comma.
 - Check the game for errors after making changes to ensure everything works as expected.
+
+## Replacing or adding to recipes the game already has
+
+By default your recipe replaces the one the game ships for that item, which is what the mod has always done. If you want to keep the game's recipe as well and have two ways to craft the item, set `"replace": false` on that entry: the game's recipe stays and yours is added next to it, and the workbench shows both, each with its own ingredients.
+
+```json
+"molotov": {
+  "enabled": true,
+  "replace": false,
+  "requiredlevel": 2,
+  "resource": "molotov",
+  "givesamount": 1,
+  "requirements": {
+    "bottle": 1,
+    "alcohol": 1,
+    "rag": 1
+  }
+}
+```
+
+Turning the flag back the other way (or editing any other field) takes effect on the next workbench open, without a restart.
+
+## The game's recipes are saved for you
+
+The first time you open a workbench the mod writes every recipe the game itself has into `CustomCraftingRecipes.json`, using the same fields, with `"enabled": false` and `"replace": false`. They do nothing while they are disabled. To use one of them, set `"enabled": true` on it: that adds the game's recipe a second time next to the one already there, so set `"replace": true` as well if you want it to replace the game's recipe instead.
+
+Only the first recipe of an item is saved if the game gives that item more than one recipe (the config format holds one recipe per item).
+
+The mod's own defaults in `BepInEx/config/amione.DarkwoodCustomizer/ModDefaults/CustomCraftingRecipes.json` are written with `"enabled": true` and `"replace": true`, so they replace the game's recipe for that item when it has one, which is what they did before the replace flag existed. Set `"replace": false` on one of them (in your own `CustomCraftingRecipes.json`, since the defaults file is rewritten by the mod) to also keep the game's recipe.

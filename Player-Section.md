@@ -2,6 +2,8 @@
 
 This section allows you to customize various aspects of the player's abilities, health, stamina, movement, and skills.
 
+In the F2 menu this section is split into `General`, `Stats`, `Stamina`, `Health`, `Speed` and `Cheats` groups.
+
 #### `Enable Section`
 - **Description**: Activates this section of the mod, allowing for modifications related to the player's settings.
 - **Type**: `Boolean`
@@ -15,6 +17,13 @@ This section allows you to customize various aspects of the player's abilities, 
 - **Default Value**: `90`
 - **Example Value**: `370`
 - **Explanation**: A value of `370` is recommended for normal gameplay. Setting it to `720` allows you to see everything at once.
+
+#### `Player FoV at Night Only`
+- **Description**: Applies the Player FoV only during the night.
+- **Type**: `Boolean`
+- **Default Value**: `false`
+- **Example Value**: `true`
+- **Explanation**: When enabled, the game's default FoV is used during the day and the `Player FoV` value above only applies at night. Useful if you want a wide FoV for visibility in the dark without changing how the game looks in daylight. The switch happens automatically at dawn and dusk, no save reload needed.
 
 #### `Player Sight Distance`
 - **Description**: Sets the player's sight range for normal vision.

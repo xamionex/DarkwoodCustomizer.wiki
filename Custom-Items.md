@@ -2,6 +2,13 @@
 
 ### In this guide, we’ll walk through how to edit `CustomItems.json` to create or modify items using this mod. You will be able to adjust various properties of items, such as their names, descriptions, functionalities, and more.
 
+Loading the file is controlled by its own config section, `CustomItems` in `amione.DarkwoodCustomizer.cfg`:
+
+- `Enable Section`: applies the values from `CustomItems.json` (and the mod defaults) to the game's items. Disable it to keep the game's own item values while the rest of the Items section still works.
+- `Note`: a reminder of where the file lives.
+
+Both rows are also shown in the in-game `Custom Items` window (F6) above the Save and Reload buttons, and `Load Mod Defaults First` (which lives in the Items section) is shown there too.
+
 ## Understanding CustomItems.json
 
 The `CustomItems.json` file allows you to define and modify items in the game. It uses a structured format with several fields that can be adjusted:
