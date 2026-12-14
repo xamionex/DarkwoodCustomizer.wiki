@@ -4,6 +4,8 @@ The mod ships with its own in-game menu system, opened with hotkeys. It does not
 
 All windows can be opened during gameplay and in the main menu. The game does NOT pause while a window is open, the world keeps running around you. Windows close with `Esc` or their own hotkey.
 
+All UI text and setting descriptions follow the language chosen in `!Mod` -> `Language`, or the game language when set to `Detect from game`. The first option in the language picker is always `Detect from game`. See the Localization page for details.
+
 ### Dragging and resizing
 
 Every window can be moved by dragging its title bar and resized by dragging the bottom-right corner handle. Both track the mouse from the grab point, so they follow the cursor exactly even during fast movement or when the cursor leaves the window bounds. Positions and sizes persist for the session. To reset or set exact values, open the UI Manager (F7), which lists every window with X, Y, width and height fields, per-window Apply and Reset buttons, and a Reset All button.
@@ -13,6 +15,7 @@ Every window can be moved by dragging its title bar and resized by dragging the 
 Opens a window with a tab for every config section of the mod. Every config option can be changed live from this menu:
 
 - Numbers and strings are text fields; number values apply as you type.
+- Settings with a fixed list of options (such as `Language` in `!Mod`) show the current option as a button. Click it to open an option grid below the setting row, then click an option to apply it immediately.
 - Each setting has a `?` button. Click it to pin the setting's description in the info bar of the window, click again to clear it.
 - Each setting has a `Reset` button that puts it back to the default value it ships with.
 - Hotkeys have a Change button: click it, then press the new key combination. Press modifier keys and the main key together or in sequence, then release all of them to commit. Modifiers (Ctrl, Shift, Alt) are detected automatically regardless of press order. Esc cancels.

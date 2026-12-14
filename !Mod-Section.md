@@ -16,8 +16,15 @@ You can also check the [GitHub wiki](https://github.com/xamionex/DarkwoodCustomi
 #### `Version`
 - **Description**: Displays the current version of the mod.
 - **Type**: `String` (Read-only)
-- **Default Value**: `1.6.4`
+- **Default Value**: `1.7.5`
 - **Explanation**: This is a static value showing the version of the mod you're using. You cannot modify this value.
+
+#### `Language`
+- **Description**: Language used by the mod UI and config display text.
+- **Type**: `String` (dropdown)
+- **Default Value**: `Detect from game`
+- **Accepted Values**: `Detect from game`, `English`, `中文`, `Deutsch`, `Español`, `Suomi`, `Français`, `Magyar`, `Italiano`, `Polski`, `Português (Brasil)`, `Русский`, `Türkçe`
+- **Explanation**: `Detect from game` follows the game language setting. Pick any other value to force the mod interface and config descriptions into that language without changing the game language. Changes made in F2 apply immediately. See the Localization page for details and translation files.
 
 #### `Enable Debug Logs`
 - **Description**: Toggles logging of debug messages (such as player information).
